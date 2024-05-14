@@ -49,4 +49,4 @@ Para garantizar la seguridad en el front-end, se implementan las siguientes medi
 - **Node.js**: Se requiere Node.js 14 o superior para la ejecución del front-end.
 - **Navegador Web`**: Se recomienda utilizar Google Chrome, Mozilla Firefox o Microsoft Edge para la visualización óptima de la interfaz de usuario.
 
-**Para mas información del proyecto clone el repositorio [Generics](https://github.com/aleramiirez/Generics) y siga los pasos de la [wiki](https://github.com/aleramiirez/Generics/wiki).
+**Para mas información del proyecto clone el repositorio [Generics](https://github.com/aleramiirez/Generics) y siga los pasos de la [wiki](https://github.com/aleramiirez/Generics/wiki).**
