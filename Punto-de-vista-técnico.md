@@ -1,20 +1,5 @@
 # 1. Estructura del Proyecto
 
-## Detalles del servicio
-
-- Descripción: Servicio frontend que proporciona la interfaz de usuario para interactuar con los microservicios del sistema.
-- Tecnologías y Frameworks:
-    - ``React.js``
-    - ``Redux`` (para la gestión del estado)
-    - ``React Router`` (para el enrutamiento)
-    - ``Material-UI`` (para la interfaz de usuario)
-    - ``Axios`` (para realizar solicitudes HTTP)
-    - ``JWT Decode`` (para decodificar tokens JWT)
-    - ``Formik`` (para la gestión de formularios)
-    - ``Yup`` (para la validación de formularios)
-    - ``Enzyme`` (para pruebas de componentes)
-    - ``ESLint y Prettier`` (para el formateo y linting del código)
-
 ##  Componentes Principales
 
 ### Login Component
