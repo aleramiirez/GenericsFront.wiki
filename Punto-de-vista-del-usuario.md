@@ -14,6 +14,12 @@
 2. Escribe en la terminal el comando `mvn clean package -DskipTest` para limpiar la aplicación.
 3. Escibe `docker-compose up` para iniciar la aplicación.
 
+## - Requisitos del sistema
+
+- **Node.js** es un entorno de tiempo de ejecución de JavaScript que permite ejecutar JavaScript fuera de un navegador web.
+- **npm** es el administrador de paquetes de Node.js que se utiliza para instalar, compartir y gestionar las dependencias de los paquetes de JavaScript.
+- **nvm** (Node Version Manager): Es una herramienta que permite instalar y gestionar múltiples versiones de Node.js en un sistema
+
 # 2. Como usar la aplicación
 
 Al iniciar la aplicación, se presentará una pantalla de autenticación o registro. Para registrarse, se solicitará al usuario ingresar su nombre, apellidos, correo electrónico y contraseña. Además, se ofrecerá la opción de habilitar la autenticación de doble factor (2FA) para una mayor seguridad. Para activar el 2FA, el usuario deberá escanear el código QR generado con Google Authenticator y luego ingresar el código proporcionado.
